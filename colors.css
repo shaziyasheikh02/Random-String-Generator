@@ -1,0 +1,12 @@
+:root {
+  --page-bg: #f8cfd3;  
+  --title-color: #e72828;
+  --text-color:#020101;
+}
+
+body {
+  background-color: var(--page-bg) !important;
+  color: var(--text-color);
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
